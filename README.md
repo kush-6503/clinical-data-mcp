@@ -25,7 +25,7 @@ No arbitrary SQL and no record-level output: trial IDs are pattern-checked, tabl
 | Unit tests | 8 passed | Re-run December 2026 (SQLite) |
 | Records | 37,002 total, 36,958 accepted, 44 quarantined | Re-run December 2026 (SQLite) |
 | Claude Desktop `data_quality` call against Databricks | Same counts; first call timed out, retry succeeded | Historical run |
-| Direct Python retrieval latency | About 493 ms average over 30 warm runs (not end-to-end MCP) | Historical measurement |
+| Warm backend retrieval latency | About 493 ms average over 30 calls (not end-to-end MCP; raw timing log not retained) | Historical measurement |
 | Packaging | Wheel published to a local Sonatype Nexus repository | Historical |
 
 ## Run
