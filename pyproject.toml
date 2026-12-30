@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=65", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kush-clinical-data-mcp"
+version = "1.0.0"
+description = "Clinical data product with Databricks and Claude MCP integration"
+authors = [
+    {name = "Kush Govani"}
+]
+requires-python = ">=3.10"
+
+dependencies = [
+    "mcp",
+    "databricks-sql-connector",
+    "python-dotenv",
+    "pandas",
+    "streamlit",
+    "plotly"
+]
+
+[tool.setuptools]
+py-modules = ["pipeline", "tools", "server", "dashboard"]
+include-package-data = false
