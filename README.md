@@ -1,5 +1,7 @@
 # Clinical Data MCP Server
 
+**Stack:** Python · FastMCP · Databricks SQL · SQLite · Streamlit · Pytest
+
 Model Context Protocol server that lets Claude Desktop query curated clinical-trial aggregates through three read-only tools. All data is synthetic.
 
 ```mermaid
